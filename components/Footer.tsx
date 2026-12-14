@@ -34,12 +34,12 @@ export default function Footer() {
             </p>
           </div>
 
-          <div className="flex flex-col items-start gap-3 text-sm">
+          <div className="flex min-w-0 flex-col items-start gap-3 text-sm">
             <div className="flex items-center gap-2">
               <FaEnvelope className="text-indigo-500 dark:text-cyan-400" />
               <a
                 href="mailto:muriqielvir8@gmail.com"
-                className="hover:text-indigo-500 dark:hover:text-cyan-400 transition"
+                className="min-w-0 break-all transition hover:text-indigo-500 dark:hover:text-cyan-400"
               >
                 muriqielvir8@gmail.com
               </a>
@@ -66,13 +66,13 @@ export default function Footer() {
         </div>
 
         <div className="mt-8 flex flex-col gap-6 border-t border-slate-200/80 pt-6 dark:border-slate-800 md:flex-row md:items-center md:justify-between">
-          <div className="flex gap-6 text-xl">
+          <div className="flex flex-wrap gap-3 text-xl">
             <a
               href="https://github.com/ElvirM1"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="transition duration-150 hover:text-slate-900 dark:hover:text-white"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full transition duration-150 hover:bg-slate-100 hover:text-slate-900 dark:hover:bg-slate-800 dark:hover:text-white"
             >
               <FaGithub />
             </a>
@@ -81,7 +81,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="transition duration-150 hover:text-blue-600 dark:hover:text-sky-400"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full transition duration-150 hover:bg-slate-100 hover:text-blue-600 dark:hover:bg-slate-800 dark:hover:text-sky-400"
             >
               <FaLinkedin />
             </a>
@@ -90,7 +90,7 @@ export default function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="text-base transition duration-150 hover:text-pink-500 dark:hover:text-pink-400"
+              className="inline-flex h-11 w-11 items-center justify-center rounded-full text-base transition duration-150 hover:bg-slate-100 hover:text-pink-500 dark:hover:bg-slate-800 dark:hover:text-pink-400"
             >
               <FaInstagram />
             </a>

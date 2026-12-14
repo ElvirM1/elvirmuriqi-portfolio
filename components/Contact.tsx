@@ -22,7 +22,7 @@ const contactHighlights = [
   },
   {
     label: "Location",
-    value: "Pristina, Kosovo",
+    value: "Kosovo · Open to Remote",
     href: undefined,
     Icon: MapPin,
   },
@@ -98,11 +98,11 @@ export default function Contact() {
                     <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-sky-50 to-blue-100 text-sky-600 shadow-sm dark:from-sky-500/15 dark:to-blue-600/15 dark:text-sky-400">
                       <Icon className="h-4 w-4" />
                     </span>
-                    <span>
+                    <span className="min-w-0">
                       <span className="block text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400">
                         {label}
                       </span>
-                      <span className="mt-1 block text-sm font-semibold text-slate-800 dark:text-slate-100">
+                      <span className="mt-1 block break-words text-sm font-semibold text-slate-800 dark:text-slate-100">
                         {value}
                       </span>
                     </span>

@@ -4,12 +4,12 @@ import { motion } from "framer-motion";
 
 const experiences = [
   {
-    role: "Software Engineer",
+    role: "Full Stack Engineer",
     company: "Genpact",
-    type: "Internship · Remote",
-    date: "Sep 2025 ",
+    type: "Remote",
+    date: "Sep 2025 – Mar 2026",
     description:
-      "Shipping features and fixing bugs in a live production codebase. Working across backend and full-stack tasks in an agile team — Jira-tracked sprints, CI/CD pipelines, and code reviews as standard workflow.",
+      "Delivered features and fixed bugs in a live production codebase, contributing to backend and full-stack tasks within an agile engineering team using Jira, CI/CD pipelines, and code reviews.",
     skills: ["React", ".NET", "Python", "FastAPI", "Docker", "CI/CD", "Jira"],
     dotColor: "bg-blue-600 dark:bg-cyan-400",
   },

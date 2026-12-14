@@ -334,11 +334,11 @@ export default function Projects() {
                   <div className="mb-4 flex items-start justify-between gap-4">
                     <div>
                       <h3
-                        className={`mb-1 bg-gradient-to-r ${accentFrom} ${accentTo} bg-clip-text text-xl font-bold text-transparent`}
+                        className={`mb-1 break-words bg-gradient-to-r ${accentFrom} ${accentTo} bg-clip-text text-xl font-bold text-transparent`}
                       >
                         {title}
                       </h3>
-                      <p className="text-sm text-slate-600 dark:text-slate-300">
+                      <p className="break-words text-sm text-slate-600 dark:text-slate-300">
                         {description}
                       </p>
                     </div>

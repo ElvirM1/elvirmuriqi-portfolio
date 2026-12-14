@@ -43,7 +43,7 @@ const skillGroups = [
     title: "Databases",
     Icon: Database,
     accent: "from-indigo-500 to-blue-600",
-    skills: ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Supabase"],
+    skills: ["SQL Server", "PostgreSQL", "MySQL", "MongoDB", "Supabase", "Drizzle ORM"],
   },
   {
     title: "Tools and Workflow",

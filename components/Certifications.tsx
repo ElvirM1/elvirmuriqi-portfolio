@@ -84,7 +84,7 @@ export default function Certifications() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
-            className="rounded-[28px] border border-slate-200/70 bg-white/75 p-6 shadow-sm backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/75"
+            className="min-w-0 rounded-[24px] border border-slate-200/70 bg-white/75 p-4 sm:rounded-[28px] sm:p-6 shadow-sm backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/75"
           >
             <h3 className="mb-6 flex items-center gap-2 text-lg font-bold text-slate-800 dark:text-slate-100">
               <HiAcademicCap className="text-2xl text-blue-600 dark:text-cyan-400" />
@@ -103,7 +103,7 @@ export default function Certifications() {
                     ease: "easeOut",
                   }}
                   viewport={{ once: true }}
-                  className="flex items-start gap-3 rounded-xl bg-slate-50 p-4 ring-1 ring-slate-100 dark:bg-slate-800/60 dark:ring-slate-700 hover:ring-blue-400/40 dark:hover:ring-cyan-500/40 transition-colors duration-200"
+                  className="flex min-w-0 items-start gap-2.5 sm:gap-3 rounded-xl bg-slate-50 p-3 sm:p-4 ring-1 ring-slate-100 dark:bg-slate-800/60 dark:ring-slate-700 hover:ring-blue-400/40 dark:hover:ring-cyan-500/40 transition-colors duration-200"
                 >
                   <motion.span
                     initial={{ scale: 0 }}
@@ -118,11 +118,11 @@ export default function Certifications() {
                   >
                     <HiBadgeCheck className="mt-0.5 shrink-0 text-xl text-blue-600 dark:text-cyan-400" />
                   </motion.span>
-                  <div>
-                    <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                  <div className="min-w-0 flex-1">
+                    <p className="break-words text-sm font-semibold leading-snug text-slate-800 dark:text-slate-100">
                       {name}
                     </p>
-                    <p className="text-xs text-slate-500 dark:text-slate-400">
+                    <p className="mt-1 break-words text-xs leading-snug text-slate-500 dark:text-slate-400">
                       {issuer}
                     </p>
                   </div>
@@ -156,9 +156,9 @@ export default function Certifications() {
                     ease: "easeOut",
                   }}
                   viewport={{ once: true }}
-                  className="flex items-center justify-between gap-3 rounded-xl bg-slate-50 p-4 ring-1 ring-slate-100 dark:bg-slate-800/60 dark:ring-slate-700 hover:ring-indigo-400/40 dark:hover:ring-indigo-500/40 transition-colors duration-200"
+                  className="flex min-w-0 items-center gap-2 sm:gap-3 rounded-xl bg-slate-50 p-3 sm:p-4 ring-1 ring-slate-100 dark:bg-slate-800/60 dark:ring-slate-700 hover:ring-indigo-400/40 dark:hover:ring-indigo-500/40 transition-colors duration-200"
                 >
-                  <div className="flex items-center gap-3 min-w-0">
+                  <div className="flex min-w-0 flex-1 items-center gap-2 sm:gap-3">
                     <motion.span
                       initial={{ scale: 0 }}
                       whileInView={{ scale: 1 }}
@@ -172,7 +172,7 @@ export default function Certifications() {
                     >
                       <HiBadgeCheck className="shrink-0 text-xl text-indigo-600 dark:text-indigo-400" />
                     </motion.span>
-                    <p className="text-sm font-semibold text-slate-800 dark:text-slate-100 truncate">
+                    <p className="min-w-0 break-words text-sm font-semibold leading-snug text-slate-800 dark:text-slate-100">
                       {name}
                     </p>
                   </div>
@@ -181,7 +181,7 @@ export default function Certifications() {
                     whileHover={{ scale: 1.07, y: -1 }}
                     whileTap={{ scale: 0.94 }}
                     transition={{ type: "spring", stiffness: 400, damping: 18 }}
-                    className="inline-flex shrink-0 items-center gap-1 rounded-lg border border-indigo-200 bg-white px-2.5 py-1 text-xs font-medium text-indigo-700 shadow-sm transition-colors hover:border-indigo-400 hover:bg-indigo-50 dark:border-indigo-800/70 dark:bg-slate-900 dark:text-indigo-300 dark:hover:border-indigo-600 dark:hover:bg-indigo-900/30"
+                    className="inline-flex min-h-9 shrink-0 items-center gap-1 rounded-lg border border-indigo-200 bg-white px-2 sm:px-2.5 py-1 text-xs font-medium text-indigo-700 shadow-sm transition-colors hover:border-indigo-400 hover:bg-indigo-50 dark:border-indigo-800/70 dark:bg-slate-900 dark:text-indigo-300 dark:hover:border-indigo-600 dark:hover:bg-indigo-900/30"
                   >
                     <ExternalLink className="h-3 w-3" />
                     View

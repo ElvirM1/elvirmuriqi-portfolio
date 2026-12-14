@@ -17,6 +17,37 @@ type Project = {
 };
 
 const projectsData: Project[] = [
+  {
+    title: "Diar Avdyli Hair Studio",
+    description:
+      "A production-ready, full-stack appointment booking and staff management platform built for a real barbershop.",
+    bullets: [
+      "Customer booking with barber-specific services and live appointment availability",
+      "Private staff accounts, role-based access, and individual appointment management",
+      "WhatsApp booking integration, working-hour configuration, and monthly statistics",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Drizzle ORM", "Neon", "Vercel"],
+    accentFrom: "from-slate-800",
+    accentTo: "to-slate-500",
+    liveUrl: "https://diaravdyli-booking.vercel.app",
+    githubUrl: "https://github.com/ElvirM1/barber-studio-booking",
+  },
+  {
+    title: "FrameOS — PVC Factory Management",
+    description:
+      "A full-stack management system designed for PVC and aluminium window and door manufacturing workflows.",
+    bullets: [
+      "Order management with a workflow focused on production and delivery",
+      "Structured PostgreSQL data model with secure authentication and organization-based access",
+      "Albanian interface designed around practical factory operations",
+    ],
+    tech: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Drizzle ORM", "Better Auth", "Vercel"],
+    accentFrom: "from-cyan-700",
+    accentTo: "to-blue-500",
+    liveUrl: "https://frameos-pvc.vercel.app",
+    githubUrl: "https://github.com/ElvirM1/frameos-pvc-factory-management",
+  },
+
   // 1
   {
     title: "Law Firm Website",
